@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/SwiggyUIPageR/static/css/main.aa7a727d.css",
+    "main.js": "/SwiggyUIPageR/static/js/main.83b6567a.js",
+    "static/js/453.15c7e972.chunk.js": "/SwiggyUIPageR/static/js/453.15c7e972.chunk.js",
+    "index.html": "/SwiggyUIPageR/index.html",
+    "main.aa7a727d.css.map": "/SwiggyUIPageR/static/css/main.aa7a727d.css.map",
+    "main.83b6567a.js.map": "/SwiggyUIPageR/static/js/main.83b6567a.js.map",
+    "453.15c7e972.chunk.js.map": "/SwiggyUIPageR/static/js/453.15c7e972.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.aa7a727d.css",
+    "static/js/main.83b6567a.js"
+  ]
+}
