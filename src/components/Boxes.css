@@ -1,0 +1,50 @@
+.whole-box{
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+    margin-top: 40px;
+}
+
+.small-box1,.small-box2,.small-box3{
+    background-color: white;
+    height: 17rem;
+    width: 17rem;
+    padding-left: 30px;
+    border: none;
+    border-radius: 30px;
+    line-height: 10px;
+    padding-top: 15px;
+}
+
+.small-box1 h3,.small-box2 h3,.small-box3 h3{
+    font-weight: bold;
+    font-size: 25px;
+}
+
+.small-box1 p,.small-box2 p,.small-box3 p{
+    color: rgb(0, 0, 0);
+    font-size: 17px;
+}
+
+.offer{
+    color: rgb(244, 87, 9);
+    background-color: hwb(31 88% 0%);
+    /* background-color: linear-gradient(to right, orange, yellow); */
+    padding: 10px;
+    width: 50%;
+    border-radius: 15px;
+}
+
+.arrow{
+    justify-content: center; 
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background-color: #f95712;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    font-size: 25px;
+    margin-top: 85px;
+    cursor: pointer;
+}

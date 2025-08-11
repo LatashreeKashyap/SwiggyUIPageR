@@ -1,0 +1,30 @@
+.searches{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  height: 10vh;
+  padding-top: 25px;
+  padding-bottom: 15px;
+}
+
+.res,.loc{
+    padding: 10px 10px;
+}
+
+.loc{
+    height: 2rem;
+    width: 18rem;
+    padding-left: 15px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+.res{
+    height: 2rem;
+    width: 28rem;
+    padding-left: 15px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
